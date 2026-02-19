@@ -1,0 +1,87 @@
+
+
+.container{
+    width: 1170px;
+    margin: 0 auto;
+    
+}
+
+.title{
+    font-size: 36px;
+    font-family: "Delius Unicase", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    text-align: center;
+    margin-bottom: 80px;
+    margin-top: 120px;
+}
+
+.grid_container{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(auto);
+    gap: 30px;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.gal_item{
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.gal_author{
+    color: white;
+}
+
+.gal_item_col-2{
+    grid-column: span 2;
+    
+}
+
+.life-box{
+   display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 30px; 
+}
+
+.gal_item_col-2_row-2{
+    grid-column: span 2;
+    grid-row: span 2;
+    
+}
+
+.gal_item_row_2{
+    grid-row: span 2;
+    
+}
+
+.portrait-box{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 30px;  
+}
+
+.gal_title {
+    position: absolute;
+    bottom: 7px;
+    left: 0;
+    background: #4644462f;
+    width: 90%;
+    padding: 8px 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.portrait{
+    margin-bottom: 120px;
+}
